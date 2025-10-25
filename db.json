@@ -1,0 +1,36 @@
+{
+  "user": [
+    {
+      "id": "c795",
+      "name": "testUser 2",
+      "email": "testUser@gmail.com",
+      "phone": "4567891234",
+      "password": "test@13"
+    },
+    {
+      "id": "48a2",
+      "name": "Vishal Dubey",
+      "email": "dubeyvishal9256@gmail.com",
+      "phone": "9601307186"
+    },
+    {
+      "id": "4b81",
+      "name": "Praveen",
+      "email": "praveen@gmail.com",
+      "phone": "9601307186"
+    },
+    {
+      "id": "e5b0",
+      "name": "sonu",
+      "email": "sonu@gmail.com",
+      "phone": "8554612487486"
+    },
+    {
+      "id": "facc",
+      "name": "vishal dubeyu",
+      "email": "vishal121@gmail.com",
+      "phone": "1234567891",
+      "password": "hello@123"
+    }
+  ]
+}
